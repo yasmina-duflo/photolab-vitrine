@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Réinterprétation pédagogique de la section des articles vedette de Photolab Guadeloupe.">
+  <title>Photolab — Vos souvenirs prennent forme</title>
+  <meta name="theme-color" content="#65145c">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E✦%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:ital,wght@0,600;0,700;1,600;1,700&display=swap">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/main.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#contenu">Aller au contenu</a>
+  <div class="project-note">Projet d'étude non officiel – réinterprétation pédagogique</div>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#accueil" aria-label="Photolab, accueil">
+        <span class="brand-mark" aria-hidden="true">✦</span>
+        <span class="brand-word">PHOTO<span>LAB</span></span>
+      </a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="main-nav">
+        <span class="sr-only">Ouvrir le menu</span><span></span><span></span><span></span>
+      </button>
+      <nav id="main-nav" class="main-nav" aria-label="Navigation principale">
+        <a href="#accueil">Accueil</a>
+        <a href="#vedettes">Nos articles vedette</a>
+        <a href="#contact">Nous trouver</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="contenu">
+    <section class="hero container" id="accueil">
+      <div class="hero-copy">
+        <p class="eyebrow"><span></span> La personnalisation en Guadeloupe</p>
+        <h1>Vos photos.<br><em>Vos objets.</em><br>Votre histoire.</h1>
+        <p class="hero-text">Transformez vos plus beaux souvenirs en créations à offrir, à partager ou à garder près de vous.</p>
+        <a class="button button-primary" href="#vedettes">Découvrir les articles <span aria-hidden="true">→</span></a>
+      </div>
+      <div class="hero-art" aria-hidden="true">
+        <div class="sun-disc"></div>
+        <div class="photo-frame"><div class="photo-sky"></div><div class="photo-hills"></div><div class="photo-sun"></div></div>
+        <span class="spark spark-one" aria-hidden="true">✦</span><span class="spark spark-two">✳</span>
+        <span class="round-sticker">FAIT<br>AVEC<br>VOS PHOTOS</span>
+      </div>
+    </section>
+
+    <section class="featured-section" id="vedettes">
+      <div class="container">
+        <div class="section-heading">
+          <div><p class="eyebrow"><span></span> À personnaliser</p><h2>Nos articles <em>vedette</em></h2></div>
+          <p>Des idées originales pour faire vivre vos images autrement.</p>
+        </div>
+        <div class="toolbar">
+          <div class="filter-row" role="group" aria-label="Filtrer les articles">
+            <button class="filter-button is-active" type="button" data-filter="all" aria-pressed="true">Tous</button>
+            <button class="filter-button" type="button" data-filter="deco" aria-pressed="false">Décoration</button>
+            <button class="filter-button" type="button" data-filter="mug" aria-pressed="false">Mugs</button>
+          </div>
+          <div class="sort-box">
+            <label for="sort">Trier par</label>
+            <select id="sort">
+              <option value="default">Sélection Photolab</option>
+              <option value="asc">Prix croissant</option>
+              <option value="desc">Prix décroissant</option>
+            </select>
+          </div>
+        </div>
+
+        <p class="filter-status" id="filter-status" role="status" aria-live="polite">3 articles affichés</p>
+        <div class="product-grid">
+          <article class="product-card" data-category="deco" data-price="34.90">
+            <a class="product-visual visual-snow" href="https://photolabguadeloupe.com/produit/boule-a-neige/" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">
+              <img src="assets/images/boule_de_neige.jpg" width="800" height="551" loading="lazy" alt="Boule à neige personnalisée contenant une photo de famille, posée sur une rondelle de bois">
+              <span class="visual-tag">Souvenir à exposer</span>
+            </a>
+            <div class="product-info"><div><p class="product-type">Décoration personnalisée</p><h3>Boule à neige</h3><p class="product-price"><span class="sr-only">Prix : </span>34,90&nbsp;€</p></div><a class="text-link" href="https://photolabguadeloupe.com/produit/boule-a-neige/" target="_blank" rel="noopener">Voir l'article<span class="sr-only"> Boule à neige (nouvel onglet)</span> <span aria-hidden="true">↗</span></a></div>
+          </article>
+          <article class="product-card" data-category="mug" data-price="39.90">
+            <a class="product-visual visual-mug" href="https://photolabguadeloupe.com/produit/mug-bicolore/" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">
+              <img src="assets/images/mug_photo.jpg" width="736" height="410" loading="lazy" alt="Deux mugs blancs personnalisés avec des photos d'amies et un décor de feuilles tropicales">
+              <span class="visual-tag">Le cadeau utile</span>
+            </a>
+            <div class="product-info"><div><p class="product-type">Mug personnalisé</p><h3>Mug bicolore</h3><p class="product-price"><span class="sr-only">Prix : </span>39,90&nbsp;€</p></div><a class="text-link" href="https://photolabguadeloupe.com/produit/mug-bicolore/" target="_blank" rel="noopener">Voir l'article<span class="sr-only"> Mug bicolore (nouvel onglet)</span> <span aria-hidden="true">↗</span></a></div>
+          </article>
+          <article class="product-card" data-category="mug" data-price="44.90">
+            <a class="product-visual visual-spoon" href="https://photolabguadeloupe.com/produit/mug-cuillere/" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">
+              <img src="assets/images/photo_mug.jpg" width="612" height="702" loading="lazy" alt="Grand mug blanc personnalisé avec une photo de deux amies souriantes">
+              <span class="visual-tag">Le petit détail en plus</span>
+            </a>
+            <div class="product-info"><div><p class="product-type">Mug personnalisé</p><h3>Mug cuillère</h3><p class="product-price"><span class="sr-only">Prix : </span>44,90&nbsp;€</p></div><a class="text-link" href="https://photolabguadeloupe.com/produit/mug-cuillere/" target="_blank" rel="noopener">Voir l'article<span class="sr-only"> Mug cuillère (nouvel onglet)</span> <span aria-hidden="true">↗</span></a></div>
+          </article>
+        </div>
+        <a class="button button-primary shop-link" href="https://photolabguadeloupe.com/boutique" target="_blank" rel="noopener">Voir tous les produits<span class="sr-only"> (boutique officielle, nouvel onglet)</span> <span aria-hidden="true">↗</span></a>
+        <p class="image-disclaimer">Photographies libres de droits (crédits dans le README et les mentions légales de la maquette), à titre d'illustration : elles ne correspondent pas forcément au modèle exact de chaque article. Prix relevés sur le site public de Photolab, à titre d'exemple.</p>
+      </div>
+    </section>
+
+    <section class="contact-band" id="contact">
+      <div class="container contact-inner">
+        <div><p class="eyebrow eyebrow-light"><span></span> À votre service en Guadeloupe</p><h2>Un souvenir à<br><em>faire durer ?</em></h2></div>
+        <div class="contact-actions"><p>Retrouvez les informations et la boutique en ligne sur le site officiel de Photolab.</p><a class="button button-light" href="https://photolabguadeloupe.com/" target="_blank" rel="noopener">Visiter le site officiel <span aria-hidden="true">↗</span></a></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-main">
+      <a class="brand brand-footer" href="#accueil"><span class="brand-mark" aria-hidden="true">✦</span><span class="brand-word">PHOTO<span>LAB</span></span></a>
+      <p class="footer-tagline">Vos souvenirs méritent<br>une belle impression.</p>
+      <div class="footer-links"><h2>Explorer</h2><a href="#vedettes">Articles vedette</a><a href="https://photolabguadeloupe.com/contact/" target="_blank" rel="noopener">Contact officiel</a></div>
+    </div>
+    <div class="container footer-bottom"><span>© 2026 — Maquette pédagogique indépendante</span><a href="mentions-legales.html">Mentions légales de la maquette</a><span>Projet non officiel</span></div>
+  </footer>
+</body>
+</html>
