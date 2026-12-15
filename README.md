@@ -19,11 +19,13 @@ Section réintégrée : « Nos articles vedette ». Objectif : une grille de car
 ## Avant / après
 **Section d'origine (site Photolab)**
 
-<img width="1897" height="926" alt="Capture d&#39;écran 2026-12-15 093805" src="https://github.com/user-attachments/assets/1ff1137c-7c89-43af-9fa3-310f2be878c5" />
+<img width="1896" height="926" alt="avant" src="https://github.com/user-attachments/assets/895936e2-7a10-403d-82be-70b88a7cd67a" />
+
 
 **Ma version**
 
-<img width="1896" height="926" alt="Capture d&#39;écran 2026-12-15 093856" src="https://github.com/user-attachments/assets/b514c229-b624-4935-816e-b7fb07316cfc" />
+<img width="1897" height="922" alt="après" src="https://github.com/user-attachments/assets/25043729-8961-41c7-bd15-d4f435cc3ccd" />
+
 
 ### Défauts constatés sur la section d'origine
 1. **Contenu masqué par le bouton WhatsApp flottant.** Sur mobile, il recouvre le titre « Nos articles vedette » et le bouton « Voir tous les produits ». *Conséquence : des clientes ne voient pas le titre ni le bouton qui mène à la boutique.*
@@ -54,9 +56,9 @@ Variables CSS : `--plum`, `--magenta`, `--cream`, `--ink`, `--muted`. Chaque car
 
 | Fichier | Source | Lien |
 |---|---|---|
-| `boule_de_neige.jpg` | [À REMPLACER PAR UNE IMAGE LIBRE : auteur + plateforme] | [lien Unsplash ou Pexels] |
-| `mug_photo.jpg` | Image générée par IA (ChatGPT) | – |
-| `photo_mug.jpg` | [À REMPLACER PAR UNE IMAGE LIBRE : auteur + plateforme] | [lien Unsplash ou Pexels] |
+| `boule_de_neige.jpg` |<img width="780" height="537" alt="photoglobe-carrousel6 jpg" src="https://github.com/user-attachments/assets/f3c8917d-08cc-4390-97b2-c5f02ab569e7" /> |(https://www.smartphoto.fr/cadeaux-photo/boule-a-neige)|
+| `mug_photo.jpg`  |<img width="736" height="410" alt="mug_photo" src="https://github.com/user-attachments/assets/27561e83-be24-4827-a54d-3c7740850e6e" /> |Image générée par IA (ChatGPT) |
+| `photo_mug.jpg` | <img width="612" height="702" alt="slide-1" src="https://github.com/user-attachments/assets/fd778122-c3da-4a8e-946e-e3f8f3aeb82c" /> |(https://www.canvaschamp.co.uk/custom-tea-coffee-mugs) |
 
 ## Compétences mobilisées
 HTML sémantique, CSS responsive, JavaScript DOM, accessibilité (RGAA / WCAG 2.2 AA), mesure de performance, Git.
